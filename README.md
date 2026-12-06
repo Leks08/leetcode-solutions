@@ -57,6 +57,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Leks08/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Leks08/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/Leks08/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
@@ -116,6 +117,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0009-palindrome-number](https://github.com/Leks08/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Leks08/leetcode-solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Leks08/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Leks08/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Leks08/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -151,10 +153,12 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/Leks08/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 | [2427-number-of-common-factors](https://github.com/Leks08/leetcode-solutions/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
 |  |
@@ -164,4 +168,16 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [2427-number-of-common-factors](https://github.com/Leks08/leetcode-solutions/tree/master/2427-number-of-common-factors) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
