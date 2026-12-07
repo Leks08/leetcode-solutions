@@ -45,6 +45,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0050-powx-n](https://github.com/Leks08/leetcode-solutions/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Leks08/leetcode-solutions/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Leks08/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
+| [0326-power-of-three](https://github.com/Leks08/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/Leks08/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Array
 |  |
@@ -118,6 +119,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0050-powx-n](https://github.com/Leks08/leetcode-solutions/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Leks08/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
+| [0326-power-of-three](https://github.com/Leks08/leetcode-solutions/tree/master/0326-power-of-three) |
 | [0507-perfect-number](https://github.com/Leks08/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Leks08/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
