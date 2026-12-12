@@ -3,7 +3,6 @@
 I am solving Data Structures and Algorithms problems on LeetCode to improve my coding skills.
 
 ##Progress
-- Total Problems Solved: 50+
 - Languages Used: C / C++
 
 ##Topics Covered
