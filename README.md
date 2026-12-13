@@ -30,6 +30,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0796-rotate-string](https://github.com/Leks08/leetcode-solutions/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Leks08/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Leks08/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Leks08/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Leks08/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Linked List
