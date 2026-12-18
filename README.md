@@ -61,6 +61,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0033-search-in-rotated-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0054-spiral-matrix](https://github.com/Leks08/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0078-subsets](https://github.com/Leks08/leetcode-solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Leks08/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Leks08/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Leks08/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
@@ -219,6 +220,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Leks08/leetcode-solutions/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 ## Matrix
 |  |
@@ -244,4 +246,8 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Leks08/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Leks08/leetcode-solutions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
