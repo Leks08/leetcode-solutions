@@ -36,6 +36,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Leks08/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -128,6 +129,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0560-subarray-sum-equals-k](https://github.com/Leks08/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Leks08/leetcode-solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Leks08/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -170,6 +172,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -180,6 +183,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0242-valid-anagram](https://github.com/Leks08/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -193,6 +197,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Leks08/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Memoization
 |  |
 | ------- |
