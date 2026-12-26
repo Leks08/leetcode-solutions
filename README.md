@@ -94,6 +94,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Leks08/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Leks08/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -136,6 +137,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Leks08/leetcode-solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Leks08/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -190,6 +192,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -252,6 +255,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | ------- |
 | [0054-spiral-matrix](https://github.com/Leks08/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1929-concatenation-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Union-Find
 |  |
 | ------- |
