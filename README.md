@@ -37,6 +37,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Leks08/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Leks08/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -176,6 +177,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1922-count-good-numbers](https://github.com/Leks08/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [2427-number-of-common-factors](https://github.com/Leks08/leetcode-solutions/tree/master/2427-number-of-common-factors) |
+| [3894-traffic-signal-color](https://github.com/Leks08/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -257,6 +259,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0054-spiral-matrix](https://github.com/Leks08/leetcode-solutions/tree/master/0054-spiral-matrix) |
 | [1929-concatenation-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Leks08/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Union-Find
 |  |
 | ------- |
