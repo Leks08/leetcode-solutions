@@ -80,6 +80,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0162-find-peak-element](https://github.com/Leks08/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/Leks08/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
+| [0260-single-number-iii](https://github.com/Leks08/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Leks08/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -249,6 +250,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | ------- |
 | [0078-subsets](https://github.com/Leks08/leetcode-solutions/tree/master/0078-subsets) |
 | [0137-single-number-ii](https://github.com/Leks08/leetcode-solutions/tree/master/0137-single-number-ii) |
+| [0260-single-number-iii](https://github.com/Leks08/leetcode-solutions/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Leks08/leetcode-solutions/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Matrix
