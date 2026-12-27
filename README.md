@@ -84,6 +84,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Leks08/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Leks08/leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Leks08/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -124,6 +125,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0234-palindrome-linked-list](https://github.com/Leks08/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Leks08/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Leks08/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
@@ -183,6 +185,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String Matching
@@ -195,6 +198,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0242-valid-anagram](https://github.com/Leks08/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
+| [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
@@ -290,4 +294,8 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Leks08/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
