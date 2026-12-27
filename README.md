@@ -71,6 +71,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0039-combination-sum](https://github.com/Leks08/leetcode-solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Leks08/leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0054-spiral-matrix](https://github.com/Leks08/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/Leks08/leetcode-solutions/tree/master/0055-jump-game) |
 | [0078-subsets](https://github.com/Leks08/leetcode-solutions/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Leks08/leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Leks08/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -162,6 +163,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Leks08/leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/Leks08/leetcode-solutions/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Leks08/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Leks08/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Leks08/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -186,6 +188,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Leks08/leetcode-solutions/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Leks08/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/Leks08/leetcode-solutions/tree/master/0860-lemonade-change) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
