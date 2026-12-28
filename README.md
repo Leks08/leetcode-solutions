@@ -101,6 +101,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [2104-sum-of-subarray-ranges](https://github.com/Leks08/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Leks08/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Leks08/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Binary Search
 |  |
 | ------- |
@@ -281,6 +282,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Leks08/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Leks08/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Newton's Method
 |  |
 | ------- |
