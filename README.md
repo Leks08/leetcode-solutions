@@ -26,6 +26,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0205-isomorphic-strings](https://github.com/Leks08/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Leks08/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Leks08/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0415-add-strings](https://github.com/Leks08/leetcode-solutions/tree/master/0415-add-strings) |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Leks08/leetcode-solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0796-rotate-string](https://github.com/Leks08/leetcode-solutions/tree/master/0796-rotate-string) |
@@ -180,6 +181,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0204-count-primes](https://github.com/Leks08/leetcode-solutions/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/Leks08/leetcode-solutions/tree/master/0326-power-of-three) |
+| [0415-add-strings](https://github.com/Leks08/leetcode-solutions/tree/master/0415-add-strings) |
 | [0507-perfect-number](https://github.com/Leks08/leetcode-solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Leks08/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -271,6 +273,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Leks08/leetcode-solutions/tree/master/0054-spiral-matrix) |
+| [0415-add-strings](https://github.com/Leks08/leetcode-solutions/tree/master/0415-add-strings) |
 | [1929-concatenation-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Leks08/leetcode-solutions/tree/master/3894-traffic-signal-color) |
