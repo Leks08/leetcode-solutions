@@ -36,6 +36,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1844-replace-all-digits-with-characters](https://github.com/Leks08/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/Leks08/leetcode-solutions/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Leks08/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Leks08/leetcode-solutions/tree/master/3894-traffic-signal-color) |
@@ -99,6 +100,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Leks08/leetcode-solutions/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Leks08/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Leks08/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Leks08/leetcode-solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
@@ -145,6 +147,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0560-subarray-sum-equals-k](https://github.com/Leks08/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Leks08/leetcode-solutions/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Leks08/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/Leks08/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Stack
@@ -222,6 +225,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/Leks08/leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Leks08/leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Leks08/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Leks08/leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Memoization
 |  |
