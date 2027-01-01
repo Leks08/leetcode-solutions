@@ -115,6 +115,7 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Leks08/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/Leks08/leetcode-solutions/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Leks08/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Leks08/leetcode-solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Leks08/leetcode-solutions/tree/master/0704-binary-search) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Leks08/leetcode-solutions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -316,4 +317,8 @@ I am solving Data Structures and Algorithms problems on LeetCode to improve my c
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Leks08/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Leks08/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
